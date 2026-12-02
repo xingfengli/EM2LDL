@@ -14,7 +14,7 @@ To balance open scientific reproducibility with legal, ethical, and privacy-gove
 Raw audio waveforms are **not** publicly redistributed on GitHub. Access to the de-identified, short-segment audio files (3,998 utterances) is restricted to verified academic and non-commercial researchers upon execution of a binding **Data Use Agreement (DUA)**.
 
 #### How to Request Audio Access
-1. **Download and Review the DUA:** Download the `DUA_Template.pdf` from this repository (or request a copy via email).
+1. **Download and Review the DUA:** Download the `LA.pdf` from this repository (or request a copy via email).
 2. **Complete and Sign:** Fill in your name, academic affiliation, institutional title, and intended research purpose, and sign the agreement (a faculty supervisor's signature is required for students).
 3. **Submit via Institutional Email:** Send the signed DUA from your **official academic or institutional email address** (personal email domains such as Gmail/QQ/163 will not be processed) to:
    * **Contact Email:** `xfli@cityu.edu.mo`
